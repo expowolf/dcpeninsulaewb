@@ -1,0 +1,3 @@
+# Suppression list — one per line: domain, email address, or business name.
+# Anything listed here is skipped by every phase. Add immediately when someone
+# asks not to be contacted, bounces, or is a bad fit. Text after # is ignored.

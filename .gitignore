@@ -1,0 +1,9 @@
+# Prospecting working data — contains contact details for real businesses.
+# Never commit this; the repo may become public.
+prospects/pipeline.json
+prospects/call-list.md
+prospects/*/
+__pycache__/
+*.pyc
+.env
+.env.*
