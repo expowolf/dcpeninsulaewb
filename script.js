@@ -31,7 +31,7 @@
 
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // ---- Slot-machine price (featured plan only) -------------------------
+  // ---- Slot-machine price -------------------------
   // The reels spin through whole cycles and always land back on the plan's
   // real price, so the motion draws the eye without ever showing a number
   // the package doesn't actually cost.
